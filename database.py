@@ -29,7 +29,6 @@ class DataBase():
         self.collection2 = self.kurlar_db["Geçmiş_Veriler"]
 
         self.collection_olustur()
-        #self.collection2.insert_one({"mesaj": "deneme"})
         
     def collection_olustur(self):
         if "Kullanici" not in self.giris_db.list_collection_names():
