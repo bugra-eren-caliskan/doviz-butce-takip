@@ -124,7 +124,6 @@ class API():
             if self.gemini_client is None:
                 self.gemini_client = genai.Client(api_key=GEMINI_API_KEY)
 
-            # Tarih ve fiyatları Gemini'nin okuyabileceği düz metne çevir
             veri_metni = ""
             for t, f in zip(tarihler, alislar):
                 veri_metni += f"{t}: {f} TL\n"
