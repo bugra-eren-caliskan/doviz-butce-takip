@@ -151,22 +151,6 @@ class API():
                         
 
 
-if __name__ == "__main__":
-    api = API()
-
-    print("--- 1. TRUNÇGİL CANLI KUR TESTİ ---")
-    canli = api.guncel_kur_getir()
-    if canli:
-        print("Güncelleme Zamanı:", canli.get("Update_Date"))
-        print("USD Alış / Satış:", canli["USD"]["Alış"], "/", canli["USD"]["Satış"])
-        print("EUR Alış / Satış:", canli["EUR"]["Alış"], "/", canli["EUR"]["Satış"])
-        print("Gram Altın:", canli["gram-altin"]["Alış"], "/", canli["gram-altin"]["Satış"])
-        print("Gümüş:", canli["gumus"]["Alış"], "/", canli["gumus"]["Satış"])
-
-        # Tüm mevcut birim kodlarını görmek için:
-        print("\nMevcut tüm birimler:", list(canli.keys()))
-    else:
-        print("Canlı kurlar alınamadı!")
 
  
 
